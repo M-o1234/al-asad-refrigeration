@@ -1,7 +1,7 @@
 import project1Image from '../../image/1.jpeg';
 import project2Image from '../../image/2.jpeg';
 import project3Image from '../../image/3.jpeg';
-import project4Image from '../../image/4.jpeg';
+import project4Image from '../../image/WhatsApp Image 2026-08-25 at 9.44.43 PM.jpeg';
 import project5Image from '../../image/5.jpeg';
 import project6Image from '../../image/6.jpeg';
 
