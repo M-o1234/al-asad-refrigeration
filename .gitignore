@@ -1,4 +1,5 @@
 node_modules/
 dist/
 *.zip
+netlify-upload/
 .DS_Store
