@@ -3,7 +3,7 @@ import vue from '@vitejs/plugin-vue'
 import { fileURLToPath, URL } from 'node:url'
 
 export default defineConfig({
-  base: '/al-asad-refrigeration/',
+  base: process.env.GITHUB_ACTIONS ? '/al-asad-refrigeration/' : '/',
   plugins: [vue()],
   resolve: {
     alias: {
