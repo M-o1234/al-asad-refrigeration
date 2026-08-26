@@ -1,0 +1,284 @@
+/* -------------------------------------------------------------
+ * Al Asad Refrigeration & Freezing - Main Design System & CSS
+ * ------------------------------------------------------------- */
+
+:root {
+  /* Brand Color Tokens */
+  --primary-navy: #0A192F;
+  --primary-blue: #0A4D68;
+  --ice-blue: #088395;
+  --ice-cyan: #00FFCA;
+  --ice-light: #EBF4F6;
+  --accent-gold: #EAB308;
+  --accent-gold-hover: #CA8A04;
+  --frost-card-bg: rgba(255, 255, 255, 0.92);
+  --frost-card-dark: rgba(10, 25, 47, 0.85);
+
+  /* Grayscale & Slate */
+  --bg-light: #F8FAFC;
+  --text-dark: #0F172A;
+  --text-muted: #64748B;
+  --border-light: #E2E8F0;
+  
+  /* Layout & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+  --shadow-sm: 0 4px 12px rgba(10, 25, 47, 0.05);
+  --shadow-md: 0 10px 30px rgba(10, 25, 47, 0.08);
+  --shadow-lg: 0 20px 40px rgba(8, 131, 149, 0.15);
+  --shadow-glow: 0 0 25px rgba(0, 255, 202, 0.35);
+
+  --font-arabic: 'Cairo', sans-serif;
+  --font-english: 'Outfit', 'Cairo', sans-serif;
+  --transition-fast: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-arabic);
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Container & Grids */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Typography Utilities */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--primary-navy);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--primary-navy) 0%, var(--ice-blue) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-cyan {
+  background: linear-gradient(135deg, var(--ice-blue) 0%, #00B4D8 50%, var(--ice-cyan) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-padding {
+  padding: 5rem 0;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 3rem 0;
+  }
+}
+
+.section-header {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 3.5rem auto;
+}
+
+.section-header .section-badge {
+  display: inline-block;
+  background: rgba(8, 131, 149, 0.1);
+  color: var(--ice-blue);
+  padding: 0.4rem 1.2rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  border: 1px solid rgba(8, 131, 149, 0.2);
+}
+
+.section-header h2 {
+  font-size: 2.3rem;
+  margin-bottom: 1rem;
+}
+
+.section-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+/* Button System */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.8rem;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  transition: var(--transition-fast);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--ice-blue) 100%);
+  color: #FFFFFF;
+  box-shadow: 0 4px 15px rgba(10, 77, 104, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(8, 131, 149, 0.4);
+  background: linear-gradient(135deg, var(--ice-blue) 0%, var(--primary-blue) 100%);
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: #FFFFFF;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+.btn-whatsapp:hover {
+  background: #1EBE57;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+}
+
+.btn-secondary {
+  background: #FFFFFF;
+  color: var(--primary-navy);
+  border: 2px solid var(--border-light);
+}
+
+.btn-secondary:hover {
+  border-color: var(--ice-blue);
+  color: var(--ice-blue);
+  background: var(--ice-light);
+  transform: translateY(-2px);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+  color: #FFFFFF;
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
+}
+
+/* Glassmorphism Card Style */
+.frost-card {
+  background: var(--frost-card-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-normal);
+}
+
+.frost-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-5px);
+  border-color: rgba(8, 131, 149, 0.3);
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--primary-navy);
+  font-size: 0.95rem;
+}
+
+.form-control, .form-select {
+  width: 100%;
+  padding: 0.85rem 1.2rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-light);
+  background-color: #FFFFFF;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text-dark);
+  transition: var(--transition-fast);
+}
+
+.form-control:focus, .form-select:focus {
+  outline: none;
+  border-color: var(--ice-blue);
+  box-shadow: 0 0 0 4px rgba(8, 131, 149, 0.12);
+}
+
+.form-control.is-invalid, .form-select.is-invalid {
+  border-color: #EF4444;
+}
+
+.invalid-feedback {
+  color: #EF4444;
+  font-size: 0.85rem;
+  margin-top: 0.35rem;
+  font-weight: 600;
+}
+
+/* RTL / LTR Helpers */
+[dir="rtl"] .me-auto { margin-left: auto; }
+[dir="rtl"] .ms-auto { margin-right: auto; }
+[dir="ltr"] .me-auto { margin-right: auto; }
+[dir="ltr"] .ms-auto { margin-left: auto; }
+
+/* Grid System */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 992px) {
+  .grid-3, .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .grid-2, .grid-3, .grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
